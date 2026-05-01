@@ -1,4 +1,4 @@
-pcap_insight
+PcapInsight project for 3PillarGlobal AI Cohort 4
 
 Overview
 
