@@ -15,3 +15,4 @@ htmlcov/
 .coverage
 tests/*.out
 tests/*.log
+.idea/
