@@ -10,14 +10,14 @@ This module implements a simple in-memory batching queue and a lightweight rate-
 Production deployments should replace the in-memory queue with a durable broker (Redis/Celery, Kafka) and an API gateway for robust rate-limiting.
 """
 import asyncio
-import time
 import logging
+import time
+
 logger = logging.getLogger(__name__)
 
 from fastapi import APIRouter, HTTPException, Request, Depends
 from pydantic import BaseModel
 from typing import List, Dict, Any, Optional
-from fastapi import FastAPI
 
 from models.inference import ModelRegistry
 # Authentication dependency

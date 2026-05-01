@@ -1,0 +1,9 @@
+INSTRUCTIONS:
+You are a network analyst. Given the canonical feature list, produce a concise JSON object with keys:
+- summary: short human-readable summary
+- anomalies: list of flow_ids considered anomalous
+- risk_score: integer 0-100
+
+Feature list placeholder: {features}
+
+Return only JSON with keys: summary, anomalies, risk_score, provenance.

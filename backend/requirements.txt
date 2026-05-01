@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+# Optional parsers
+scapy
+pyshark
+pytest
+httpx
+prometheus_client
